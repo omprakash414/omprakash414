@@ -11,6 +11,6 @@ With a strong foundation in both **wet-lab molecular biology** (DNA/RNA extracti
 
 📫 **How to reach me:**
 * **Google Scholar:** [Omprakash Shete](https://scholar.google.com/citations?user=q-q8cvgAAAAJ&hl=en)
-* **LinkedIn:** [in/omprakash-shete](https://linkedin.com)
+* **LinkedIn:** [omprakash-shete](https://www.linkedin.com/in/omprakash-shete/)
 * **ResearchGate:** [Omprakash Shete](https://www.researchgate.net/profile/Omprakash-Shete)
 * **Email:** omprakashs@iiitd.ac.in
